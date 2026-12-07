@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1c1917"/>
+  <rect x="34" y="34" width="444" height="444" rx="74" fill="none" stroke="#35302c" stroke-width="4"/>
+  <g transform="translate(256,232)">
+    <rect x="-78" y="-78" width="156" height="156" fill="none" stroke="#e4d9c8" stroke-width="6"/>
+    <rect x="-78" y="-78" width="156" height="156" transform="rotate(45)" fill="none" stroke="#e4d9c8" stroke-width="6"/>
+    <circle cx="0" cy="0" r="36" fill="#292524" stroke="#a8a093" stroke-width="4"/>
+  </g>
+  <text x="256" y="428" text-anchor="middle" fill="#f3ead8" font-family="Georgia, serif" font-size="34">القرآن</text>
+  <text x="256" y="462" text-anchor="middle" fill="#a8a093" font-family="Georgia, serif" font-size="18" letter-spacing="4">AYAH COMPANION</text>
+</svg>

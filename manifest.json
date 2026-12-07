@@ -1,0 +1,19 @@
+{
+  "name": "Red Letters",
+  "short_name": "Red Letters",
+  "description": "Ask anything. Answered only in the red-letter words of Jesus.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100e0c",
+  "theme_color": "#f3eee6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
